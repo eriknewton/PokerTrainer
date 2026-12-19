@@ -31,7 +31,13 @@ jobs:
         run: sh Solver/endgame/build-xcframework.sh
 
       - name: Swift format lint
-        run: xcrun swift-format lint --recursive Sources App Tests
+        run: |
+          if xcrun swift-format dump-configuration | grep -q '"shouldGroupImports"'; then
+            xcrun swift-format lint --recursive Sources App Tests
+          else
+            python3 -c 'import json; d=json.load(open(".swift-format")); d.get("orderedImports",{}).pop("shouldGroupImports",None); json.dump(d,open("/tmp/swift-format.json","w"))'
+            xcrun swift-format lint --configuration /tmp/swift-format.json --recursive Sources App Tests
+          fi
 
       - name: Swift tests
         run: swift test
