@@ -1,0 +1,4 @@
+// Copy to Local.xcconfig and fill in. Local.xcconfig is ignored by git, so your team
+// identifier never leaves your machine.
+DEVELOPMENT_TEAM = ABCDE12345
+APP_BUNDLE_IDENTIFIER = com.yourname.pokertrainer

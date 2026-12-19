@@ -1,0 +1,13 @@
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+.renders/
+Solver/postflop-solver/
+Solver/bench/target/
+Solver/PhoneBench/build/
+Solver/endgame/target/
+Solver/PTEndgame.xcframework/
+Solver/PhoneBench/App/RecordedRequests.swift
+Config/Local.xcconfig

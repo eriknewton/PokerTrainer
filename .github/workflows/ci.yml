@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  rust-and-swift:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+          targets: aarch64-apple-ios
+
+      - name: Fetch pinned postflop-solver
+        run: sh Solver/fetch-solver.sh
+
+      - name: Rust format, clippy, and tests
+        working-directory: Solver/endgame
+        run: |
+          cargo fmt --check
+          cargo clippy --all-targets -- -D warnings
+          cargo test --release
+
+      - name: Build XCFramework
+        run: sh Solver/endgame/build-xcframework.sh
+
+      - name: Swift format lint
+        run: xcrun swift-format lint --recursive Sources App Tests
+
+      - name: Swift tests
+        run: swift test

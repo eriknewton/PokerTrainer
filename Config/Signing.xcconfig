@@ -1,0 +1,11 @@
+// Who signs the app and what it is called on the phone.
+//
+// These are placeholders. To install on your own iPhone, copy Local.xcconfig.example to
+// Local.xcconfig (which git ignores) and put your own Apple developer team and a bundle
+// identifier you own there. Failure mode: with the placeholders left in, a simulator build
+// works and a device build stops with "requires a development team".
+DEVELOPMENT_TEAM =
+APP_BUNDLE_IDENTIFIER = com.example.pokertrainer
+TIMING_BUNDLE_IDENTIFIER = $(APP_BUNDLE_IDENTIFIER).timing
+
+#include? "Local.xcconfig"

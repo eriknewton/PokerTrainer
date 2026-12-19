@@ -1,0 +1,26 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 60;
+    objects = {
+        B00000000000000000000001 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = YES; LastUpgradeCheck = 2650; TargetAttributes = { B00000000000000000000002 = {CreatedOnToolsVersion = 26.5;}; };}; buildConfigurationList = B00000000000000000000003; compatibilityVersion = "Xcode 15.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = B00000000000000000000004; productRefGroup = B00000000000000000000006; projectDirPath = ""; projectRoot = ""; targets = (B00000000000000000000002); };
+        B00000000000000000000002 = {isa = PBXNativeTarget; buildConfigurationList = B00000000000000000000007; buildPhases = (B00000000000000000000008, B00000000000000000000009); buildRules = (); dependencies = (); name = PhoneBench; productName = PhoneBench; productReference = B0000000000000000000000C; productType = "com.apple.product-type.application"; };
+        B00000000000000000000003 = {isa = XCConfigurationList; buildConfigurations = (B00000000000000000000010); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+        B00000000000000000000004 = {isa = PBXGroup; children = (B0000000000000000000000D, B00000000000000000000019, B00000000000000000000006); sourceTree = "<group>"; };
+        B00000000000000000000006 = {isa = PBXGroup; children = (B0000000000000000000000C); name = Products; sourceTree = "<group>"; };
+        B00000000000000000000007 = {isa = XCConfigurationList; buildConfigurations = (B00000000000000000000012); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+        B00000000000000000000008 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (B00000000000000000000016, B00000000000000000000018); runOnlyForDeploymentPostprocessing = 0; };
+        B00000000000000000000009 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        B0000000000000000000000C = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhoneBench.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        B0000000000000000000000D = {isa = PBXGroup; children = (B00000000000000000000014, B00000000000000000000017); path = App; sourceTree = "<group>"; };
+        B00000000000000000000010 = {isa = XCBuildConfiguration; buildSettings = {CLANG_ENABLE_MODULES = YES; SDKROOT = iphoneos; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SWIFT_VERSION = 5.0; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; DEBUG_INFORMATION_FORMAT = dwarf; ONLY_ACTIVE_ARCH = YES; }; name = Debug; };
+        B00000000000000000000012 = {isa = XCBuildConfiguration; baseConfigurationReference = B00000000000000000000019; buildSettings = {CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Solver Timing"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UILaunchScreen_Generation = YES; INFOPLIST_KEY_UIFileSharingEnabled = YES; INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = "$(TIMING_BUNDLE_IDENTIFIER)"; PRODUCT_NAME = "$(TARGET_NAME)"; SUPPORTED_PLATFORMS = iphoneos; TARGETED_DEVICE_FAMILY = 1; OTHER_LDFLAGS = ("$(PROJECT_DIR)/../endgame/target/aarch64-apple-ios/release/libpt_endgame.a"); }; name = Debug; };
+        B00000000000000000000014 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BenchApp.swift; sourceTree = "<group>"; };
+        B00000000000000000000016 = {isa = PBXBuildFile; fileRef = B00000000000000000000014; };
+        B00000000000000000000017 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordedRequests.swift; sourceTree = "<group>"; };
+        B00000000000000000000018 = {isa = PBXBuildFile; fileRef = B00000000000000000000017; };
+        B00000000000000000000019 = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Signing.xcconfig; path = ../../Config/Signing.xcconfig; sourceTree = "<group>"; };
+    };
+    rootObject = B00000000000000000000001;
+}

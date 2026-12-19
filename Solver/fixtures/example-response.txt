@@ -1,0 +1,13 @@
+version=1
+status=ok
+solved=1
+seconds=0.01
+iterations=40
+gap=0.21
+memory=1
+node=decision
+actor=second
+actions=f,c,r240,a340
+first=AsKd:0.9,QsQd:0.05,8s6s:0.6
+second=KhQh:1,9s9d:1,AhJh:0.5,7s6s:1
+strategy=KhQh:0.1/0.9/0/0;9s9d:0/0.2/0.3/0.5;AhJh:1/0/0/0;7s6s:0.95/0.05/0/0

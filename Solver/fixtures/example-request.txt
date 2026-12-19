@@ -1,0 +1,12 @@
+version=1
+board=Kc9h7d4s2c
+pot=120
+stack=340
+first=AsKd:1,QsQd:0.5,8s6s:1,JhTh:0.75
+second=KhQh:1,9s9d:1,AhJh:0.5,7s6s:1
+line=b80
+riverbet=33%,75%,150%
+riverraise=3x
+target=0.5
+iterations=300
+seconds=4

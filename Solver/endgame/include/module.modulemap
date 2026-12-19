@@ -1,0 +1,4 @@
+module PTEndgame {
+    header "pt_endgame.h"
+    export *
+}

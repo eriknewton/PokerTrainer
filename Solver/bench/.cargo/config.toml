@@ -1,0 +1,4 @@
+# The solver (last changed 2023) trips a lint that newer Rust compilers treat as an error.
+# The code is unchanged; the lint is allowed so the 2023 source builds as its author shipped it.
+[build]
+rustflags = ["-A", "dangerous_implicit_autorefs"]

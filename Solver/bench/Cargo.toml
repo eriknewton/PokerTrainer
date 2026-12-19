@@ -1,0 +1,19 @@
+[package]
+name = "solver-bench"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+
+[lib]
+name = "solver_bench"
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+rayon = "1.8.0"
+# The file-saving feature (bincode) no longer builds against current crates and is not needed here.
+postflop-solver = { path = "../postflop-solver", default-features = false, features = ["rayon"] }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
